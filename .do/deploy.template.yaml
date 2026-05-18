@@ -23,8 +23,8 @@ spec:
       dockerfile_path: Dockerfile
       source_dir: /
       github:
-        repo: tinyhumansai/openhuman
-        branch: main
+        repo: Minoo7/openhuman
+        branch: deploy-from-fork
         deploy_on_push: false
       instance_count: 1
       instance_size_slug: basic-xs
